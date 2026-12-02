@@ -1,0 +1,17 @@
+{
+  "name": "context-guard",
+  "displayName": "Context Guard",
+  "version": "1.1.0",
+  "description": "Monitors conversation token size, rewrites supported shell commands via rtk to save input tokens, and provides /handoff to continue in a fresh chat.",
+  "author": {
+    "name": "fredle09",
+    "url": "https://github.com/fredle09"
+  },
+  "homepage": "https://github.com/fredle09/context-guard",
+  "repository": "https://github.com/fredle09/context-guard",
+  "suggestedPrompts": [
+    "/handoff",
+    "Check current conversation context size and hand off if over 100k tokens",
+    "Show my rtk token savings with rtk gain"
+  ]
+}
